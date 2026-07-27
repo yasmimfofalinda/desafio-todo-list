@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Lista de Tarefas</title>
+    <link rel="stylesheet" href="style.css"> <link rel="stylesheet" href="att.css">
+</head>
+<body>
+    <main class="todo-container">
+        <header>
+            <h1>Minhas Tarefas</h1>
+        </header>
+
+        <form id="todo-form" aria-label="Formulário de tarefas">
+            <input 
+                type="text" 
+                id="todo-input" 
+                placeholder="O que você precisa fazer?" 
+                aria-label="Nova tarefa"
+                data-testid="todo-input"
+                autocomplete="off"
+            >
+            <button type="submit" id="todo-button" data-testid="todo-button">Adicionar</button>
+        </form>
+
+        <section class="todo-list-section">
+            <ul id="todo-list" data-testid="todo-list">
+
+            </ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
